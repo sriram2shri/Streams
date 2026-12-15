@@ -67,5 +67,23 @@ public class CreateStreams {
             .limit(4)
             .skip(3)
             .forEach(System.out::println);
+
+    // groupingBy & partitioningBy used for creating the groups based on the condition 
+    //groupingBy - la condition etha maari group panikalam
+    //partitionBy la boolean pattern onnu true ilana false
+
+    // min & max
+        int result = numbers.stream()
+               .min(Comparator.naturalOrder()) // .min(Integer::compareTo)
+               .orElse(0);
+               //.forEach(System.out::print);
+        System.out.println(result);
+
+    // count - for counting the values
+        long count_num = numbers.stream()
+                                .count();
+        System.out.println(count_num);
+
+    // findFirst() and anyMatch(boolean return type) also belongs to terminal operation 
     }
 }
