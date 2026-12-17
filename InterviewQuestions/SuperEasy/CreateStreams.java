@@ -1,4 +1,4 @@
-package InterviewQuestions.Easy;
+package InterviewQuestions.SuperEasy;
 
 import java.util.Arrays;
 import java.util.List;
