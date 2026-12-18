@@ -64,7 +64,7 @@ public class Easy {
         );
 
         List<Integer> num3 = arrNum.stream()
-                                   .flatMap(Collection::stream)
+                                   .flatMap(Collection::stream)//(List::stream)
                                    .collect(Collectors.toList());
         System.out.println(num3);
 
