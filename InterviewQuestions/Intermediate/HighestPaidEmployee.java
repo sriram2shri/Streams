@@ -7,7 +7,7 @@ import java.util.Map;
 import java.util.Optional;
 import java.util.stream.Collectors;
 
-import InterviewQuestions.Intermediate.dto.Employee;
+import InterviewQuestions.dto.Employee;
 
 public class HighestPaidEmployee {
     public static void main(String[]args){

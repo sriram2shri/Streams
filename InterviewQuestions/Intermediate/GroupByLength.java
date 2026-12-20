@@ -9,7 +9,7 @@ public class GroupByLength {
     public static void main(String[]args){
     List<String> names = Arrays.asList("apple","bat","apple","bat","goat");
     Map<Integer,List<String>> result = names.stream()
-                                            .collect(Collectors.groupingBy(String::length));
+                                            .collect(Collectors.groupingBy(String::length)); // n->n.length()
     System.out.println(result);
 
     //count occurence

@@ -1,4 +1,4 @@
-package InterviewQuestions.Intermediate.dto;
+package InterviewQuestions.dto;
 
 public class Employee {
 
