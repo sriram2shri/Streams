@@ -25,5 +25,20 @@ public class BiagramFrequency {
 
         System.out.println(count);
 
+        //Option 2
+        // String[] result = paragraph.replaceAll("[^a-zA-Z0-9]"," ")
+        //                        .split(" ");
+        
+        // List<String> output = IntStream.range(0,result.length-1)
+        // .mapToObj(i->result[i]+" "+result[i+1])
+        // .toList();
+        
+        // System.out.println(output);
+
+        // Map<String,Long> count = output.stream()
+        //       .collect(Collectors.groupingBy(n->n,Collectors.counting()));
+
+        // System.out.println(count);
+
     }
 }
