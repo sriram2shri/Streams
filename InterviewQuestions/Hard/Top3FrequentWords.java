@@ -18,7 +18,7 @@ public class Top3FrequentWords {
               .sorted(Comparator.comparingLong(Map.Entry<String,Long>::getValue).reversed())
               .limit(3)
               .map(Map.Entry::getKey)
-              .collect(Collectors.toList() );
+              .collect(Collectors.toList());
               
 
         System.out.println(result);

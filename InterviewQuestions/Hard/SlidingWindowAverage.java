@@ -25,6 +25,7 @@ public class SlidingWindowAverage {
 
     List<Double> output = IntStream.range(0,numbers.size()- (window_size-1))
     .mapToObj(i->numbers.subList(i,window_size+i))
+    .peek(System.out::println)
     .map(n->n.stream()
              .mapToInt(Integer::intValue)
              .average()
